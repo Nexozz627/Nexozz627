@@ -1,6 +1,6 @@
 # Hi, I'm Amine 👋
 
-Software engineering student specializing in backend development.
+Computer science student specializing in backend development.
 
 ## 🛠️ Stack
 
@@ -11,5 +11,5 @@ Software engineering student specializing in backend development.
 `React` `Tailwind CSS` — full-stack when the project calls for it
 
 **Tools**
-`Git` `VPS deployment` `Caddy` 
+`Git` `VPS deployment` `NGinx`
 
